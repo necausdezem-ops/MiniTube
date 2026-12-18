@@ -1,0 +1,22 @@
+name: Build MiniTranslate
+on:
+  push:
+    paths:
+      - 'MiniTranslate/**'
+      - '.github/workflows/build-minitranslate.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Compilar MiniTranslate
+        run: dotnet build MiniTranslate/MiniTranslate.csproj -c Release -o out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MiniTranslate-Windows-x64
+          path: out/
+          if-no-files-found: error
