@@ -1,0 +1,1 @@
+MiniTranslate build trigger.
