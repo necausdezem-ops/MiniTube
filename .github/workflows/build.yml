@@ -1,0 +1,30 @@
+name: Build MiniTube
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Compilar MiniTube
+        run: dotnet build MiniTube.csproj -c Release -o out
+
+      - name: Remover arquivos de depuração
+        shell: pwsh
+        run: Get-ChildItem out -Include *.pdb,*.xml -Recurse | Remove-Item -Force
+
+      - name: Publicar executável
+        uses: actions/upload-artifact@v4
+        with:
+          name: MiniTube-Windows-x64
+          path: out/
+          if-no-files-found: error
