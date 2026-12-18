@@ -1,0 +1,16 @@
+MINITUBE — mini YouTube flutuante
+
+COMPILAÇÃO
+O GitHub Actions compila o projeto automaticamente para Windows x64.
+Acesse a aba Actions, abra a execução "Build MiniTube" e baixe o artifact "MiniTube-Windows-x64".
+
+USO
+- Execute MiniTube.exe. O programa fica escondido na bandeja do sistema.
+- Pressione AltGr (Alt direito) para abrir ou fechar.
+- Esc ou o botão X esconde a janela.
+- Arraste pela barra superior e redimensione pelas bordas.
+- Digite na barra para pesquisar no YouTube ou cole um link.
+- Para sair, clique com o botão direito no ícone da bandeja e escolha Sair.
+
+REQUISITO
+O Microsoft Edge WebView2 Runtime precisa estar instalado. Em muitos Windows 10/11 ele já está disponível com o Edge.
