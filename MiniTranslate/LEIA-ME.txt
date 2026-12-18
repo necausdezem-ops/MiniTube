@@ -1,0 +1,21 @@
+MINITRANSLATE — tradutor flutuante neon
+
+ATALHO:
+- Pressione Ctrl direito (sozinho) para abrir ou fechar a janela.
+
+USO:
+- Digite ou cole o texto: a tradução acontece automaticamente (ou pressione Enter).
+- Shift+Enter cria uma nova linha.
+- Clique nos idiomas para trocar. O botão ⇄ inverte os idiomas e reutiliza a tradução.
+- "colar" cola da área de transferência; "copiar" copia a tradução.
+- Esc ou ✕ fecha a janela.
+- Arraste pelo topo para mover.
+- Para sair completamente: ícone na bandeja do sistema > Sair.
+
+REQUISITOS:
+- Windows 10/11 64 bits.
+- Conexão com a internet.
+- A tradução usa o endpoint web do Google Tradutor, sem chave de API.
+
+COMPILAÇÃO:
+GitHub Actions > Build MiniTranslate > Artifacts > MiniTranslate-Windows-x64.
